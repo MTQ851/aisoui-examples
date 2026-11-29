@@ -1,8 +1,11 @@
 .DS_Store
 .env
 .env.*
+.screenshot-token
 _smoke.py
 _run_smoke.ps1
+_git_push.bat
+COMMIT_MSG.txt
 *.class
 __pycache__/
 *.pyc
