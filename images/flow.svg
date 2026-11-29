@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="160" viewBox="0 0 920 160" role="img" aria-label="OpenAI SDK 把 Base URL 换成 Aisoui 后请求走向">
+  <rect width="920" height="160" fill="#f8fafc"/>
+  <rect x="16" y="36" width="200" height="88" rx="10" fill="#fff" stroke="#cbd5e1"/>
+  <text x="116" y="74" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#0f172a">你的代码</text>
+  <text x="116" y="96" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#64748b">Python / Node / Go / Java</text>
+  <polygon points="228,80 252,80 252,72 276,88 252,104 252,96 228,96" fill="#2563eb"/>
+  <rect x="292" y="36" width="220" height="88" rx="10" fill="#fff" stroke="#cbd5e1"/>
+  <text x="402" y="74" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#0f172a">官方 SDK</text>
+  <text x="402" y="96" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#64748b">只改 base_url 和 api_key</text>
+  <polygon points="524,80 548,80 548,72 572,88 548,104 548,96 524,96" fill="#2563eb"/>
+  <rect x="588" y="36" width="316" height="88" rx="10" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="746" y="68" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#1d4ed8">Aisoui 中转 api.aisoui.com</text>
+  <text x="746" y="92" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#1e40af">Gemini 对话 / 图片 / 视频</text>
+  <text x="746" y="110" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#64748b">国内直连 · 按量计费</text>
+</svg>

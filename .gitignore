@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+_smoke.py
+_run_smoke.ps1
+*.class
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+output.png
+*.exe
+*.class
+.idea/
+.vscode/
