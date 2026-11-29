@@ -41,12 +41,10 @@ print(client.chat.completions.create(
 ).choices[0].message.content)
 ```
 
-日常对话用 `gemini-3.8-flash`。更便宜用 `gemini-3.1-flash-lite`。不要填 `gpt-4o`。
-
-跑通后可以在游乐场对照效果：
+日常对话用 `gemini-3.8-flash`。更便宜用 `gemini-3.1-flash-lite`。模型 ID 以 [模型列表](https://aisoui.com/models) 为准，不要填 `gpt-4o`：
 
 <p align="center">
-  <img src="images/playground.png" alt="Aisoui 对话游乐场" width="920" />
+  <img src="images/models.png" alt="Aisoui 当前模型列表" width="920" />
 </p>
 
 ## 提供哪些 SDK / 示例
@@ -134,10 +132,10 @@ Windows：
 
 `/v1/models` 只能 **GET**。图片、视频客户端超时建议至少 180 秒。
 
-生图走 Gemini 原生 `v1beta`，控制台里也能点着试：
+生图走 Gemini 原生 `v1beta`，模型同样在列表里：
 
 <p align="center">
-  <img src="images/image-studio.png" alt="Aisoui 图片工作室" width="920" />
+  <img src="images/models-image.png" alt="Aisoui 图片与视频模型" width="920" />
 </p>
 
 ## 常见错误
