@@ -43,6 +43,10 @@ print(client.chat.completions.create(
 
 日常对话用 `gemini-3.8-flash`。更便宜用 `gemini-3.1-flash-lite`。模型 ID 以 [模型列表](https://aisoui.com/models) 为准，不要填 `gpt-4o`。
 
+<p align="center">
+  <img src="images/models.png" alt="Aisoui 模型列表" width="920" />
+</p>
+
 跑通后可在控制台 [对话游乐场](https://aisoui.com/playground) 对照：
 
 <p align="center">
